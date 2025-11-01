@@ -198,7 +198,7 @@ export default function LocknoteLanding() {
                 {/* Main app preview */}
                 <div className="relative bg-white border-8 border-gray-900 rounded-[3rem] shadow-2xl overflow-hidden transform hover:scale-105 transition-all duration-500">
                   <img 
-                    src="/src/assets/locknote.png" 
+                    src="/locknote.png" 
                     alt="Lock-Note App Preview" 
                     className="w-full h-auto"
                   />
@@ -289,7 +289,7 @@ export default function LocknoteLanding() {
                 
                 <div className="relative bg-white border-8 border-gray-900 rounded-[3rem] shadow-2xl overflow-hidden transform hover:scale-105 transition-all duration-500">
                   <img 
-                    src="/src/assets/generate-password.png" 
+                    src="/generate-password.png" 
                     alt="Generate Password Feature" 
                     className="w-full h-auto"
                   />
